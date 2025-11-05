@@ -1,0 +1,80 @@
+[
+  {
+    "inputs": [
+      { "internalType": "string", "name": "cid", "type": "string" }
+    ],
+    "name": "registerResume",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "uint256", "name": "index", "type": "uint256" },
+      { "internalType": "string", "name": "cid", "type": "string" }
+    ],
+    "name": "updateResume",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "uint256", "name": "index", "type": "uint256" }
+    ],
+    "name": "revokeResume",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "address", "name": "", "type": "address" }
+    ],
+    "name": "resumes",
+    "outputs": [
+      {
+        "components": [
+          { "internalType": "string", "name": "cid", "type": "string" },
+          { "internalType": "uint256", "name": "timestamp", "type": "uint256" },
+          { "internalType": "uint256", "name": "version", "type": "uint256" },
+          { "internalType": "bool", "name": "valid", "type": "bool" }
+        ],
+        "internalType": "struct ResumeRegistry.Resume[]",
+        "name": "",
+        "type": "tuple[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "address", "name": "owner", "type": "address" },
+      { "indexed": false, "internalType": "string", "name": "cid", "type": "string" },
+      { "indexed": false, "internalType": "uint256", "name": "version", "type": "uint256" }
+    ],
+    "name": "ResumeRegistered",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "address", "name": "owner", "type": "address" },
+      { "indexed": false, "internalType": "uint256", "name": "index", "type": "uint256" },
+      { "indexed": false, "internalType": "string", "name": "cid", "type": "string" }
+    ],
+    "name": "ResumeUpdated",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "address", "name": "owner", "type": "address" },
+      { "indexed": false, "internalType": "uint256", "name": "index", "type": "uint256" }
+    ],
+    "name": "ResumeRevoked",
+    "type": "event"
+  }
+]

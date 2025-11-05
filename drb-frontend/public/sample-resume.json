@@ -1,0 +1,16 @@
+{
+  "name": "Alice Example",
+  "wallet": "0x0000000000000000000000000000000000000000",
+  "headline": "Full Stack Developer",
+  "education": [
+    { "school": "Example University", "degree": "B.S. Computer Science", "from": "2018", "to": "2022" }
+  ],
+  "experience": [
+    { "title": "Software Engineer", "company": "Tech Co", "from": "2022-06", "to": "2024-01", "description": "Worked on React and Node services." }
+  ],
+  "projects": [
+    { "name": "Open Source Tool", "desc": "CLI to automate tasks", "link": "https://github.com/example/tool" }
+  ],
+  "skills": ["JavaScript", "React", "Node.js", "Solidity"],
+  "contact": { "email": "alice@example.com", "phone": "" }
+}
